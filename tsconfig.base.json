@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["dom", "dom.iterable", "es2022"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "baseUrl": ".",
+    "paths": {
+      "@cook-clone/contracts": ["packages/contracts/src/index.ts"],
+      "@cook-clone/parity-spec": ["packages/parity-spec/src/index.ts"],
+      "@cook-clone/prompts": ["packages/prompts/src/index.ts"],
+      "@cook-clone/ui": ["packages/ui/src/index.ts"],
+      "@cook-clone/workflows": ["packages/workflows/src/index.ts"]
+    }
+  }
+}
+

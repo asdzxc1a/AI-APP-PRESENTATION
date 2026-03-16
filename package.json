@@ -1,0 +1,18 @@
+{
+  "name": "cook-clone-workspace",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @cook-clone/web",
+    "build": "npm run build -w @cook-clone/web",
+    "start": "npm run start -w @cook-clone/web",
+    "typecheck": "npm run typecheck -w @cook-clone/web",
+    "test": "npm run test -w @cook-clone/web"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

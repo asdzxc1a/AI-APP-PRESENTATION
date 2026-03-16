@@ -1,0 +1,16 @@
+{
+  "name": "@cook-clone/ui",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@cook-clone/contracts": "*"
+  },
+  "peerDependencies": {
+    "react": "18.2.0"
+  }
+}
+
